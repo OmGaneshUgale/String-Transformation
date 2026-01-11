@@ -1,0 +1,14 @@
+( $addn 
+( $addn 2 
+X1 <- #0
+X0 <- #10
+X3 <- #0
+:add CB X0 == X3 :addno
+X1 +<- X0
+X0 -<- #1
+b :add
+:addno X0 <- X1
+return
+)
+)
+
